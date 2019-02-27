@@ -28,7 +28,7 @@
 2.  '..., because...' in commit:
        https://medium.com/webdevops/because-in-commit-message-2a7a0eb52e7c
 
-3.  investigate > git flow
+3.  investigate `git flow`
 
 4.  investigate the quality of code: 
        https://habr.com/ru/company/oleg-bunin/blog/433326/
